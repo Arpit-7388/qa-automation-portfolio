@@ -1,50 +1,37 @@
-# qa-automation-portfolio
-Professional QA Automation Portfolio using Python, Playwright, Pytest, API Testing, SQL and CI/CD.
+## UI Automation – SauceDemo
 
+A scalable UI automation framework developed using Playwright, Python and Pytest to demonstrate practical automation testing skills.
 
-# QA Automation Portfolio
+### Framework Features
 
-## About
-A practical QA Automation Engineering portfolio
-demonstrating modern software testing practices.
+- Page Object Model (POM)
+- Reusable Pytest fixtures
+- Session-scoped browser management
+- Function-scoped browser context isolation
+- Positive and negative login testing
+- Data-driven testing using Pytest parameterization
+- Centralized test configuration
+- Playwright auto-retrying assertions
 
-## Tech Stack
-- Python
-- Playwright
-- Pytest
-- Git and GitHub
-- GitHub Actions
-- API Testing
-- SQL
+### Automated Test Coverage
 
-## Projects
+| Module | Test Scenarios |
+|---|---:|
+| Login – Positive | 1 |
+| Login – Negative | 6 |
+| Total Login Scenarios | 7 |
 
-### 1. UI Automation
-E-commerce application automation using
-Playwright and Python.
+### Execute Tests
 
-### 2. API Automation
-REST API testing using Python Requests
-and Pytest.
+```bash
+python -m pytest ui_automation/tests/test_login.py -v
+```
 
-### 3. Database Testing
-SQL-based backend data validation.
+### Upcoming Enhancements
 
-### 4. CI/CD
-Automated test execution using GitHub Actions.
-
-### 5. AI in Testing
-AI-assisted test case generation
-and failure analysis.
-
-## Current Progress
-- [x] Repository created
-- [x] Python environment configured
-- [x] First Playwright test executed
-- [ ] Page Object Model
-- [ ] API Automation
-- [ ] Database Testing
-- [ ] CI/CD Integration
-- [ ] Allure Reporting
-- [ ] AI Testing Assistant
-
+- End-to-end e-commerce automation
+- API automation
+- HTML test reporting
+- Failure screenshots
+- Cross-browser execution
+- GitHub Actions CI/CD integration
